@@ -9,3 +9,4 @@ security review
 load handling
 db queries
 refactor code 
+caching
